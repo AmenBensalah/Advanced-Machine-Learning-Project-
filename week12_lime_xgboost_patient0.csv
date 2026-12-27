@@ -1,0 +1,11 @@
+feature_rule,weight
+mean texture <= 16.34,-0.15338928561937545
+worst texture <= 21.49,-0.15041214109205636
+0.06 < worst concave points <= 0.10,-0.1316086056496558
+area error <= 17.86,-0.12509894910485814
+worst perimeter <= 84.13,-0.10623483891589645
+worst radius <= 13.02,-0.10015116502200869
+worst area <= 516.15,-0.09640402321943979
+0.02 < mean concave points <= 0.03,-0.09570649282738991
+0.12 < worst concavity <= 0.23,-0.08894105809391546
+worst smoothness > 0.15,0.04698682032926773
