@@ -30,19 +30,19 @@ Dataset: [UCI Wisconsin Diagnostic Breast Cancer](https://archive.ics.uci.edu/da
 
 The models are evaluated using accuracy, sensitivity, specificity, precision, F1-score, ROC-AUC, confusion matrices and ROC curves.
 
-## Main findings
+## Implementation
 
-- The highest reported test accuracy is 98.84%, against 98.8% in the reference paper.
-- Deeper networks gave no clear gain.
-- Ensemble methods are competitive but not clearly better than a simple ANN.
-- Worst perimeter, worst area and concave points are among the most influential features.
+The `main` branch contains the baseline reproduction. Each extended study is on its own branch.
 
-## Repository structure
-
-```text
-main branch      Baseline reproduction (ml.ipynb) and this README
-other branches   Extended experiments, one study per branch
-```
+| Study | Branch | Notebook |
+|---|---|---|
+| Baseline reproduction | `main` | `ml.ipynb` |
+| Stacking and tuning | `hanin's-branch` | `WDBC_Stacking_ANN_Ensemble_v4.ipynb` |
+| Dropout, stacking and reinforcement learning | `maha's-branch` | `ml_(1) (3).ipynb` |
+| Bagging | `mohamed's-branch` | `Projet_1_WDBC_Notebook.ipynb` |
+| Deeper ANN with grid search | `youssef's-branch` | `youssef1920 (1).ipynb` |
+| Two-layer ANN and AdaBoost | `amen's-branch` | `ml.ipynb` |
+| Five-layer ANN and XGBoost | `ghaieth` | `ML validation final samedi.ipynb` |
 
 ## Requirements
 
@@ -54,17 +54,29 @@ other branches   Extended experiments, one study per branch
 pip install jupyter pandas numpy matplotlib seaborn scipy scikit-learn ucimlrepo xgboost tensorflow shap lime optuna gradio joblib
 ```
 
-## Running the project
+## Running the experiments
 
 ```bash
+git clone https://github.com/AmenBensalah/Advanced-Machine-Learning-Project-.git
+cd Advanced-Machine-Learning-Project-
+git checkout "<branch name from the table>"
 jupyter notebook
 ```
 
-Open the notebook of the chosen branch and run:
+Open the notebook listed for that branch and run:
 
 ```text
 Kernel → Restart Kernel and Run All Cells
 ```
+
+Some notebooks were written in Google Colab and may need their Colab-specific cells removed to run locally.
+
+## Main findings
+
+- The highest reported test accuracy is 98.84%, against 98.8% in the reference paper.
+- Deeper networks gave no clear gain.
+- Ensemble methods are competitive but not clearly better than a simple ANN.
+- Worst perimeter, worst area and concave points are among the most influential features.
 
 ## Reproducibility
 
