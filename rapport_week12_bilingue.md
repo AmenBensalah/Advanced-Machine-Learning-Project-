@@ -76,7 +76,7 @@ Toutes les figures sont regroupées dans le dossier [photos_week12](photos_week1
 - [Explication LIME](photos_week12/week12_lime_xgboost.png)
 - [Courbe d’apprentissage RL](photos_week12/week12_final_rl.png)
 - [Stabilité du RL sur 10 essais](photos_week12/week12_rl_stability.png)
-- [Notebook final](ML%20validation%20final%20samedi.ipynb)
+- [Notebook final — ML validation samedi 11.00h](ml%20validation%20samedi%2011.00h.ipynb)
 
 ---
 
@@ -124,4 +124,4 @@ XGBoost هو الأحسن في الأداء العام. أما ANN كشف حال
 
 إذا نحبّوا أفضل أداء عام، XGBoost هو الاختيار الأقوى. إذا الأولوية هي تقليل الحالات الخبيثة اللي ما تتكشفش، ANN ينجم يكون مفيد. النتائج باهية للتجربة، أما مازالت ما تنجمش تعوّض validation على مرضى جدد ولا رأي الطبيب.
 
-الصور الكل موجودة في dossier [photos_week12](photos_week12)، والـ notebook النهائي هو [ML validation final samedi.ipynb](ML%20validation%20final%20samedi.ipynb).
+الصور الكل موجودة في dossier [photos_week12](photos_week12)، والـ notebook النهائي هو [ml validation samedi 11.00h.ipynb](ml%20validation%20samedi%2011.00h.ipynb).
