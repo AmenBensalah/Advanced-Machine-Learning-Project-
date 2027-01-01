@@ -59,7 +59,7 @@
 
 منحنى ROC قريب جداً من الزاوية العلوية اليسرى بالنسبة إلى النموذجين، كما أن قيمة ROC-AUC تفوق 0.99. هذا يدل على قدرة ممتازة على التمييز بين الصنفين، مع أفضلية طفيفة لـ ANN في قيمة AUC في هذا الاختبار المحدد.
 
-![منحنى ROC](courbe_roc_ann_xgboost.png)
+![منحنى ROC](photos_week12/courbe_roc_ann_xgboost.png)
 
 ## 7. المتانة والشرح
 
@@ -88,6 +88,6 @@
 ## الملفات المهمة
 
 - [الدفتر النهائي](ML_validation_final.ipynb)
-- [منحنى ROC](courbe_roc_ann_xgboost.png)
-- [مقارنة الأصناف](comparaison_classes_ann_xgboost.png)
+- [منحنى ROC](photos_week12/courbe_roc_ann_xgboost.png)
+- [مقارنة الأصناف](photos_week12/comparaison_classes_ann_xgboost.png)
 - [نتائج ANN وXGBoost](week12_ann_xgboost_results.csv)
